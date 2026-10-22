@@ -103,5 +103,15 @@
       "Array",
       "Dynamic Programming"
     ]
+  },
+  {
+    "id": 120,
+    "title": "Triangle",
+    "title_slug": "triangle",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Dynamic Programming"
+    ]
   }
 ]
